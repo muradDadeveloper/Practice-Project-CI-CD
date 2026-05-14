@@ -1,0 +1,4 @@
+# CI/CD Role: Defines monorepo package boundaries for unified pnpm workspace dependency caching and execution.
+packages:
+  - 'frontend'
+  - 'backend'

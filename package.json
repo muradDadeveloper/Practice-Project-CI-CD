@@ -1,0 +1,11 @@
+{
+  "name": "practice-project-ci-cd",
+  "version": "1.0.0",
+  "private": true,
+  "cicdRole": "CI/CD Role: Orchestrates monorepo workspace scripts for unified linting, testing, and service building.",
+  "scripts": {
+    "lint": "pnpm --recursive run lint",
+    "test": "pnpm --filter backend run test && pnpm --filter frontend run test",
+    "dev": "pnpm --parallel --filter backend --filter frontend run dev"
+  }
+}
